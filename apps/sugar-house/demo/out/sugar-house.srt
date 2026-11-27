@@ -1,0 +1,107 @@
+1
+00:00:03,201 --> 00:00:06,889
+In a maple sugar house, sap boils down across
+
+2
+00:00:06,889 --> 00:00:10,741
+four copper pans until only real syrup remains.
+
+3
+00:00:11,736 --> 00:00:15,182
+Cloud savings targets work the same way: identified
+
+4
+00:00:15,182 --> 00:00:19,506
+ideas shrink through approval, implementation, and usage growth.
+
+5
+00:00:20,320 --> 00:00:23,405
+Here is the Sugar House evaporator. Each copper
+
+6
+00:00:23,405 --> 00:00:26,950
+pan holds risk-weighted monthly dollars for its stage.
+
+7
+00:00:27,750 --> 00:00:30,965
+On the right, the sight glass compares verified
+
+8
+00:00:30,965 --> 00:00:35,000
+annualised run-rate against the 480 thousand dollar target.
+
+9
+00:00:35,809 --> 00:00:38,744
+Below the pans, amber draw-off bottles count
+
+10
+00:00:38,744 --> 00:00:41,479
+cash actually banked in this fiscal year.
+
+11
+00:00:42,319 --> 00:00:47,439
+Switching the lens to Service highlights which cloud workloads dominate each pan.
+
+12
+00:00:48,243 --> 00:00:51,990
+Steam rising from the finishing pan flags a leak where
+
+13
+00:00:51,990 --> 00:00:56,083
+the latest month fell below 70 percent of verified savings.
+
+14
+00:00:56,885 --> 00:01:00,216
+Switching View-As lets an engineer focus on their own
+
+15
+00:01:00,216 --> 00:01:03,735
+opportunities while the FinOps lead sees the full house.
+
+16
+00:01:04,535 --> 00:01:08,132
+In Sight glass, the FinOps lead verifies implemented
+
+17
+00:01:08,132 --> 00:01:12,145
+savings after two full months of growth-adjusted readings.
+
+18
+00:01:12,953 --> 00:01:15,941
+Opportunities implemented less than two months ago are
+
+19
+00:01:15,941 --> 00:01:18,653
+blocked with the exact date they become eligible.
+
+20
+00:01:19,461 --> 00:01:23,940
+When a saving exceeds 125 percent of the original estimate,
+
+21
+00:01:23,940 --> 00:01:27,811
+Sugar House caps the verified value and states why.
+
+22
+00:01:28,621 --> 00:01:31,829
+Syrup ledger reconciles nominal bill drops against
+
+23
+00:01:31,829 --> 00:01:35,551
+growth-adjusted avoidance and exports cleanly for Finance.
+
+24
+00:01:36,360 --> 00:01:41,471
+Invoice import ingests monthly cost readings, flagging unknown
+
+25
+00:01:41,471 --> 00:01:45,180
+services per row while importing valid lines.
+
+26
+00:01:45,992 --> 00:01:48,661
+Sugar House turns a 20 percent cloud
+
+27
+00:01:48,661 --> 00:01:52,812
+savings target into a reconciled, leak-checked pipeline.
